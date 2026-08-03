@@ -4,7 +4,7 @@ const navItems = {
   '/': {
     name: 'home',
   },
- '../assets/cv/William_Alvarez_Solutions_Engineer_CV.pdf': {
+ '/app/assets/cv/William_Alvarez_Solutions_Engineer_CV.pdf': {
   name: 'CV',
   } 
 }
