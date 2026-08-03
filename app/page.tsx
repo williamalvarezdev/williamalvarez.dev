@@ -4,18 +4,30 @@ export default function Page() {
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
         William Alvarez
       </h1>
+    
       <p className="mb-4">
-        {`I’m a DevOps enthusiast with a strong interest in infrastructure, automation, cloud technologies, and building reliable systems. I enjoy exploring how things work behind the scenes, experimenting with new technologies, and continuously expanding my knowledge of infrastructure and operations.`}
+        {`I’m a Solutions Engineer with a background in software engineering, DevOps, cloud infrastructure, and customer-facing technical roles.`}
       </p>
+    
       <p className="mb-4">
-      {`A lot of my learning happens through hands-on projects, especially in my homelab, where I enjoy testing ideas, breaking things, fixing them, and learning from the process. I’m interested in everything from Linux and networking to containers, automation, self-hosting, and the many different layers that make modern infrastructure work.
-`}
+        {`I enjoy understanding complex problems, exploring how technology can solve them, and turning technical ideas into clear, practical solutions.`}
       </p>
-       <p className="mb-4">
-      {`Outside of technology, I enjoy reading philosophy, cooking, and learning languages. I like exploring completely different subjects and learning for the sake of understanding something new. Whether I’m experimenting with a new infrastructure project, trying a new recipe, studying a language, or reading about philosophy, I’m always curious and looking for something new to learn.
-`}
+    
+      <p className="mb-4">
+        {`My experience spans AWS, Terraform, Kubernetes, CI/CD, APIs, automation, monitoring, and backend development.`}
       </p>
-
+    
+      <p className="mb-4">
+        {`Having worked across both engineering and customer-focused roles, I’m comfortable connecting technical capabilities with customer needs and helping people understand how a solution can deliver real value.`}
+      </p>
+    
+      <p className="mb-4">
+        {`Outside of work, I enjoy experimenting with projects in my homelab, reading philosophy, cooking, and learning languages.`}
+      </p>
+    
+      <p className="mb-4">
+        {`Whether I’m testing new technology, trying a new recipe, or studying an unfamiliar subject, I’m driven by curiosity and always looking for something new to learn.`}
+      </p>
     </section>
   )
 }
